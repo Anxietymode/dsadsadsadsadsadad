@@ -1,489 +1,78 @@
-[
-  { "id": 1, "title": "Erkaklar paxtali futbolkasi", "price": 45000, "oldPrice": 65000, "category": "Kiyim", "img": "tshirt1.jpg", "rating": 4.8 },
-  { "id": 2, "title": "Ayollar yozgi ko'ylagi", "price": 125000, "oldPrice": 180000, "category": "Kiyim", "img": "dress1.jpg", "rating": 4.9 },
-  { "id": 3, "title": "Quyoshdan himoya ko'zoynagi", "price": 35000, "oldPrice": null, "category": "Aksessuar", "img": "glass1.jpg", "rating": 4.5 },
-  { "id": 4, "title": "Plyaj shippaklari (unisex)", "price": 28000, "oldPrice": 40000, "category": "Oyoq kiyim", "img": "flipflops1.jpg", "rating": 4.2 },
-  { "id": 5, "title": "Erkaklar shortigi (Linen)", "price": 89000, "oldPrice": 110000, "category": "Kiyim", "img": "shorts1.jpg", "rating": 4.7 },
-  { "id": 6, "title": "Somonli ayollar shlyapasi", "price": 55000, "oldPrice": 75000, "category": "Aksessuar", "img": "hat1.jpg", "rating": 4.6 },
-  { "id": 7, "title": "Bolalar suzish kiyimi", "price": 65000, "oldPrice": 90000, "category": "Kiyim", "img": "swim1.jpg", "rating": 5.0 },
-  { "id": 8, "title": "SADO erkaklar krossovkasi", "price": 349000, "oldPrice": 450000, "category": "Oyoq kiyim", "img": "sneaks1.jpg", "rating": 4.8 },
-  { "id": 9, "title": "Yozgi sumka (Shopper)", "price": 42000, "oldPrice": null, "category": "Aksessuar", "img": "bag1.jpg", "rating": 4.3 },
-  { "id": 10, "title": "Suv o'tkazmaydigan chexol", "price": 15000, "oldPrice": 25000, "category": "Aksessuar", "img": "case1.jpg", "rating": 4.1 },
-  { "id": 11, "title": "Erkaklar kepkasi (Puma)", "price": 55000, "oldPrice": 80000, "category": "Aksessuar", "img": "cap1.jpg", "rating": 4.7 },
-  { "id": 12, "title": "Ayollar yozgi sandallari", "price": 110000, "oldPrice": 160000, "category": "Oyoq kiyim", "img": "sandal1.jpg", "rating": 4.4 },
-  { "id": 13, "title": "Plyaj sochiqlari (Microfiber)", "price": 38000, "oldPrice": 50000, "category": "Dam olish", "img": "towel1.jpg", "rating": 4.9 },
-  { "id": 14, "title": "Intex suzish halqasi", "price": 25000, "oldPrice": 35000, "category": "Dam olish", "img": "pool1.jpg", "rating": 4.5 },
-  { "id": 15, "title": "SPF 50 quyosh kremi", "price": 62000, "oldPrice": 85000, "category": "Kosmetika", "img": "spf1.jpg", "rating": 4.8 },
-  { "id": 16, "title": "Portativ mini ventilyator", "price": 45000, "oldPrice": null, "category": "Elektronika", "img": "fan1.jpg", "rating": 4.2 },
-  { "id": 17, "title": "Ayollar polo futbolkasi", "price": 75000, "oldPrice": 100000, "category": "Kiyim", "img": "polo1.jpg", "rating": 4.6 },
-  { "id": 18, "title": "Erkaklar shippagi (Adidas)", "price": 95000, "oldPrice": 140000, "category": "Oyoq kiyim", "img": "slides1.jpg", "rating": 4.7 },
-  { "id": 19, "title": "Termos sumka (6L)", "price": 58000, "oldPrice": 80000, "category": "Dam olish", "img": "coolbag1.jpg", "rating": 4.3 },
-  { "id": 20, "title": "Yig'iladigan plyaj kursisi", "price": 120000, "oldPrice": 180000, "category": "Dam olish", "img": "chair1.jpg", "rating": 4.5 },
-  { "id": 21, "title": "Bolalar quyosh ko'zoynagi", "price": 18000, "oldPrice": 30000, "category": "Aksessuar", "img": "kidsglass1.jpg", "rating": 4.9 },
-  { "id": 22, "title": "Sport shishasi (Water bottle)", "price": 22000, "oldPrice": null, "category": "Aksessuar", "img": "bottle1.jpg", "rating": 4.4 },
-  { "id": 23, "title": "Ayollar shoyi sharfi", "price": 32000, "oldPrice": 45000, "category": "Aksessuar", "img": "scarf1.jpg", "rating": 4.1 },
-  { "id": 24, "title": "Suv to'pponchasi (katta)", "price": 45000, "oldPrice": 70000, "category": "O'yinchoq", "img": "gun1.jpg", "rating": 4.7 },
-  { "id": 25, "title": "Badminton to'plami", "price": 55000, "oldPrice": 85000, "category": "Sport", "img": "badm1.jpg", "rating": 4.6 },
-  { "id": 26, "title": "Erkaklar yozgi shim (Cotton)", "price": 145000, "oldPrice": 210000, "category": "Kiyim", "img": "pants1.jpg", "rating": 4.8 },
-  { "id": 27, "title": "Ayollar toplari (3 talik)", "price": 85000, "oldPrice": 120000, "category": "Kiyim", "img": "tops1.jpg", "rating": 5.0 },
-  { "id": 28, "title": "Hamok (to'qilgan)", "price": 110000, "oldPrice": 155000, "category": "Dam olish", "img": "hammock1.jpg", "rating": 4.4 },
-  { "id": 29, "title": "Yozgi krossovka (to'rli)", "price": 195000, "oldPrice": 280000, "category": "Oyoq kiyim", "img": "mesh1.jpg", "rating": 4.7 },
-  { "id": 30, "title": "Powerbank 10000 mAh", "price": 135000, "oldPrice": 180000, "category": "Elektronika", "img": "pb1.jpg", "rating": 4.9 }
-]
+
+const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: { delay: 3000 },
+    pagination: { el: ".swiper-pagination", clickable: true },
+    navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+});
 
 
-
-const products = [
-  { id: 1, title: "Тетрадь в клетку, 12 листов", price: 1500, oldPrice: 2000, rating: 4.9, reviews: 150, img: "📓" },
-  { id: 2, title: "Набор ручек шариковых, 10 шт", price: 12000, oldPrice: 15000, rating: 4.8, reviews: 89, img: "🖊️" },
-  { id: 3, title: "Рюкзак школьный эргономичный", price: 250000, oldPrice: 300000, rating: 5.0, reviews: 12, img: "🎒" },
-  { id: 4, title: "Пенал мягкий «Космос»", price: 45000, oldPrice: 55000, rating: 4.7, reviews: 45, img: "👝" },
-  { id: 5, title: "Дневник школьный универсальный", price: 10000, oldPrice: 12000, rating: 4.9, reviews: 230, img: "📖" },
-  { id: 6, title: "Цветные карандаши, 24 цвета", price: 35000, oldPrice: 40000, rating: 4.6, reviews: 67, img: "✏️" },
-  { id: 7, title: "Краски акварельные, 12 цветов", price: 18000, oldPrice: 22000, rating: 4.5, reviews: 34, img: "🎨" },
-  { id: 8, title: "Набор линеек (3 предмета)", price: 5000, oldPrice: 7000, rating: 4.8, reviews: 110, img: "📏" },
-  { id: 9, title: "Точилка для карандашей с контейнером", price: 8000, oldPrice: 10000, rating: 4.7, reviews: 56, img: "🔪" },
-  { id: 10, title: "Ластик мягкий, набор 3 шт", price: 4000, oldPrice: 6000, rating: 4.9, reviews: 312, img: "🧼" },
-
-];
+let cart = [];
+const cartBtn = document.getElementById('cartBtn');
+const cartModal = document.getElementById('cartModal');
+const cartOverlay = document.getElementById('cartOverlay');
+const closeCart = document.getElementById('closeCart');
+const cartList = document.getElementById('cartList');
+const totalPriceLabel = document.getElementById('totalPrice');
+const cartCountBadge = document.getElementById('cartCount');
 
 
+cartBtn.onclick = () => {
+    cartModal.classList.add('active');
+    cartOverlay.classList.add('active');
+};
 
-for (let i = 11; i <= 30; i++) {
-  products.push({
-    id: i,
-    title: `Товар категории учёба №${i}`,
-    price: Math.floor(Math.random() * 100000) + 5000,
-    oldPrice: 120000,
-    rating: (Math.random() * (5 - 4) + 4).toFixed(1),
-    reviews: Math.floor(Math.random() * 100),
-    img: "📦"
-  });
+const hideCart = () => {
+    cartModal.classList.remove('active');
+    cartOverlay.classList.remove('active');
+};
+
+closeCart.onclick = hideCart;
+cartOverlay.onclick = hideCart;
+
+
+function addToCart(name, price, img) {
+    cart.push({ name, price, img });
+    updateUI();
 }
 
-const productsDB = [
-  {
-    id: 1,
-    category: "Одежда",
-    title: "Женский костюм двойка, свободный, из ткани лен",
-    currentPrice: 202400,
-    oldPrice: 230000,
-    installment: 16281,
-    rating: 5.0,
-    reviews: 42,
-    image: "https://items.uzum.uz/1.jpg", // Ссылки на фото
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 2,
-    category: "Одежда",
-    title: "Мужской летний костюм плиссе двойка (рубашка + брюки)",
-    currentPrice: 203320,
-    oldPrice: 221000,
-    installment: 16554,
-    rating: 5.0,
-    reviews: 1,
-    image: "https://items.uzum.uz/2.jpg",
-    isFavorite: true,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 3,
-    category: "Обувь",
-    title: "Кеды женские SADO, классические черные",
-    currentPrice: 266110,
-    oldPrice: 299000,
-    installment: 21178,
-    rating: 4.8,
-    reviews: 130,
-    image: "https://items.uzum.uz/3.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 4,
-    category: "Аксессуары",
-    title: "Зонтик-автомат компактный и прочный, 100см",
-    currentPrice: 90160,
-    oldPrice: 98000,
-    installment: 6941,
-    rating: 4.7,
-    reviews: 233,
-    image: "https://items.uzum.uz/4.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 5,
-    category: "Одежда",
-    title: "Платье женское летнее, миди, шифоновое",
-    currentPrice: 155000,
-    oldPrice: 310000,
-    installment: 12450,
-    rating: 4.9,
-    reviews: 88,
-    image: "https://items.uzum.uz/5.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 6,
-    category: "Одежда",
-    title: "Футболка мужская хлопок 100%, базовая",
-    currentPrice: 45000,
-    oldPrice: 90000,
-    installment: 3800,
-    rating: 5.0,
-    reviews: 1205,
-    image: "https://items.uzum.uz/6.jpg",
-    isFavorite: true,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 7,
-    category: "Аксессуары",
-    title: "Очки солнцезащитные мужские, поляризационные",
-    currentPrice: 89000,
-    oldPrice: 150000,
-    installment: 7200,
-    rating: 4.6,
-    reviews: 54,
-    image: "https://items.uzum.uz/7.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 8,
-    category: "Обувь",
-    title: "Кроссовки мужские спортивные, дышащие",
-    currentPrice: 320000,
-    oldPrice: 450000,
-    installment: 25600,
-    rating: 4.8,
-    reviews: 320,
-    image: "https://items.uzum.uz/8.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 9,
-    category: "Одежда",
-    title: "Шорты женские джинсовые, высокая талия",
-    currentPrice: 120000,
-    oldPrice: 200000,
-    installment: 9800,
-    rating: 4.7,
-    reviews: 15,
-    image: "https://items.uzum.uz/9.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 10,
-    category: "Аксессуары",
-    title: "Сумка женская через плечо, эко-кожа",
-    currentPrice: 175000,
-    oldPrice: 250000,
-    installment: 14500,
-    rating: 4.9,
-    reviews: 210,
-    image: "https://items.uzum.uz/10.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 11,
-    category: "Одежда",
-    title: "Рубашка мужская льняная, белая",
-    currentPrice: 185000,
-    oldPrice: 230000,
-    installment: 15200,
-    rating: 5.0,
-    reviews: 40,
-    image: "https://items.uzum.uz/11.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 12,
-    category: "Обувь",
-    title: "Босоножки женские на каблуке",
-    currentPrice: 210000,
-    oldPrice: 350000,
-    installment: 18500,
-    rating: 4.5,
-    reviews: 22,
-    image: "https://items.uzum.uz/12.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 13,
-    category: "Канцелярия",
-    title: "Набор ручек пиши-стирай, 4 цвета",
-    currentPrice: 15000,
-    oldPrice: 25000,
-    installment: 1200,
-    rating: 4.8,
-    reviews: 450,
-    image: "https://items.uzum.uz/13.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 14,
-    category: "Канцелярия",
-    title: "Тетрадь общая 48 листов, клетка",
-    currentPrice: 4500,
-    oldPrice: 6000,
-    installment: 400,
-    rating: 4.9,
-    reviews: 1200,
-    image: "https://items.uzum.uz/14.jpg",
-    isFavorite: true,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 15,
-    category: "Электроника",
-    title: "Наушники беспроводные P9 Plus",
-    currentPrice: 135000,
-    oldPrice: 250000,
-    installment: 11200,
-    rating: 4.3,
-    reviews: 56,
-    image: "https://items.uzum.uz/15.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 16,
-    category: "Электроника",
-    title: "Смарт-часы 8 серии, черные",
-    currentPrice: 245000,
-    oldPrice: 500000,
-    installment: 19800,
-    rating: 4.7,
-    reviews: 18,
-    image: "https://items.uzum.uz/16.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 17,
-    category: "Одежда",
-    title: "Худи унисекс, начес, оверсайз",
-    currentPrice: 195000,
-    oldPrice: 320000,
-    installment: 16500,
-    rating: 5.0,
-    reviews: 300,
-    image: "https://items.uzum.uz/17.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 18,
-    category: "Одежда",
-    title: "Джинсы мужские классические, прямые",
-    currentPrice: 215000,
-    oldPrice: 280000,
-    installment: 17200,
-    rating: 4.8,
-    reviews: 65,
-    image: "https://items.uzum.uz/18.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 19,
-    category: "Дом",
-    title: "Постельное белье 2-х спальное, сатин",
-    currentPrice: 350000,
-    oldPrice: 480000,
-    installment: 28000,
-    rating: 4.9,
-    reviews: 140,
-    image: "https://items.uzum.uz/19.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 20,
-    category: "Дом",
-    title: "Набор кухонных ножей, 6 предметов",
-    currentPrice: 145000,
-    oldPrice: 210000,
-    installment: 11500,
-    rating: 4.7,
-    reviews: 92,
-    image: "https://items.uzum.uz/20.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 21,
-    category: "Красота",
-    title: "Маска для лица увлажняющая, набор 5 шт",
-    currentPrice: 25000,
-    oldPrice: 50000,
-    installment: 2100,
-    rating: 5.0,
-    reviews: 550,
-    image: "https://items.uzum.uz/21.jpg",
-    isFavorite: true,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 22,
-    category: "Красота",
-    title: "Фен для волос профессиональный",
-    currentPrice: 290000,
-    oldPrice: 420000,
-    installment: 23200,
-    rating: 4.8,
-    reviews: 41,
-    image: "https://items.uzum.uz/22.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 23,
-    category: "Спорт",
-    title: "Коврик для йоги нескользящий",
-    currentPrice: 115000,
-    oldPrice: 180000,
-    installment: 9200,
-    rating: 4.9,
-    reviews: 77,
-    image: "https://items.uzum.uz/23.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 24,
-    category: "Спорт",
-    title: "Бутылка для воды спортивная, 1л",
-    currentPrice: 45000,
-    oldPrice: 70000,
-    installment: 3600,
-    rating: 4.7,
-    reviews: 115,
-    image: "https://items.uzum.uz/24.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 25,
-    category: "Игрушки",
-    title: "Конструктор детский 500 деталей",
-    currentPrice: 260000,
-    oldPrice: 380000,
-    installment: 21000,
-    rating: 5.0,
-    reviews: 230,
-    image: "https://items.uzum.uz/25.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 26,
-    category: "Игрушки",
-    title: "Мягкая игрушка Гусь-обнимусь 130см",
-    currentPrice: 125000,
-    oldPrice: 200000,
-    installment: 9900,
-    rating: 4.9,
-    reviews: 840,
-    image: "https://items.uzum.uz/26.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 27,
-    category: "Одежда",
-    title: "Носки набор 10 пар, хлопок",
-    currentPrice: 35000,
-    oldPrice: 60000,
-    installment: 2800,
-    rating: 5.0,
-    reviews: 3200,
-    image: "https://items.uzum.uz/27.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 28,
-    category: "Аксессуары",
-    title: "Ремень мужской кожаный",
-    currentPrice: 85000,
-    oldPrice: 140000,
-    installment: 6800,
-    rating: 4.8,
-    reviews: 44,
-    image: "https://items.uzum.uz/28.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 29,
-    category: "Дом",
-    title: "Умная лампа RGB с пультом",
-    currentPrice: 65000,
-    oldPrice: 110000,
-    installment: 5200,
-    rating: 4.6,
-    reviews: 133,
-    image: "https://items.uzum.uz/29.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  },
-  {
-    id: 30,
-    category: "Электроника",
-    title: "Внешний аккумулятор 10000 mAh",
-    currentPrice: 155000,
-    oldPrice: 220000,
-    installment: 12400,
-    rating: 4.9,
-    reviews: 190,
-    image: "https://items.uzum.uz/30.jpg",
-    isFavorite: false,
-    deliveryTime: "Завтра"
-  }
-];
+
+function removeFromCart(index) {
+    cart.splice(index, 1);
+    updateUI();
+}
 
 
-[
-  { "id": 1, "title": "Смартфон HONOR X9b 5G, 8/256 ГБ, оранжевый", "price": 4701550, "oldPrice": 4949000, "installment": 350554, "rating": 4.9, "reviews": 746, "delivery": "Послезавтра", "image": "https://ae04.alicdn.com/kf/S8f96e8d1a1d44c77b4d3f54546497294G.jpg" },
-  { "id": 2, "title": "Apple iPhone 16 128 ГБ, Розовый", "price": 8899010, "oldPrice": 9849000, "installment": 708262, "rating": 5.0, "reviews": 2, "delivery": "26 апреля", "image": "https://backend.vst.uz/uploads/b70e7e7a-9a9e-4e4b-9e9e-9e9e9e9e9e9e.jpg" },
-  { "id": 3, "title": "Samsung Galaxy A54 5G, 8/256 ГБ, Super AMOLED", "price": 4511550, "oldPrice": 4749000, "installment": 336387, "rating": 4.8, "reviews": 58, "delivery": "Завтра", "image": "https://images.samsung.com/is/image/samsung/p6pim/uz_ru/sm-a546elgbskz/gallery/uz-ru-galaxy-a54-5g-sm-a546-sm-a546elgbskz-535940026" },
-  { "id": 4, "title": "Смартфон HONOR X8c 6/128 ГБ, NFC, Белый", "price": 1804050, "oldPrice": 1999000, "installment": 134512, "rating": 4.9, "reviews": 446, "delivery": "Послезавтра", "image": "https://openshop.uz/uploads/products/photos/202311/87247.jpg" },
-  { "id": 5, "title": "Samsung Galaxy S24 Ultra 12/512 ГБ, Серый", "price": 14250000, "oldPrice": 15500000, "installment": 1187500, "rating": 5.0, "reviews": 124, "delivery": "Завтра", "image": "https://images.samsung.com/is/image/samsung/p6pim/ru/2401/gallery/ru-galaxy-s24-s928-sm-s928bztcmgf-539324632" },
-  { "id": 6, "title": "Tecno Spark Slim 4/64 ГБ, Синий", "price": 1153000, "oldPrice": 1350000, "installment": 96000, "rating": 4.6, "reviews": 89, "delivery": "Завтра", "image": "https://img.advice.uz/img/p/1/2/3/4/12345.jpg" },
-  { "id": 7, "title": "Apple iPhone 15 Pro 256 ГБ, Натуральный титан", "price": 12450000, "oldPrice": 13200000, "installment": 1037500, "rating": 4.9, "reviews": 215, "delivery": "Завтра", "image": "https://openshop.uz/uploads/products/photos/202309/82431.jpg" },
-  { "id": 8, "title": "Xiaomi Redmi Note 13 Pro 8/256 ГБ", "price": 3250000, "oldPrice": 3600000, "installment": 270833, "rating": 4.7, "reviews": 312, "delivery": "Послезавтра", "image": "https://openshop.uz/uploads/products/photos/202401/88542.jpg" },
-  { "id": 9, "title": "Honor 90 12/512 ГБ, Изумрудный", "price": 5400000, "oldPrice": 5900000, "installment": 450000, "rating": 4.9, "reviews": 167, "delivery": "Завтра", "image": "https://openshop.uz/uploads/products/photos/202307/81234.jpg" },
-  { "id": 10, "title": "Poco X6 Pro 12/512 ГБ, Желтый", "price": 4100000, "oldPrice": 4400000, "installment": 341666, "rating": 4.8, "reviews": 45, "delivery": "Послезавтра", "image": "https://openshop.uz/uploads/products/photos/202401/88210.jpg" },
-  { "id": 11, "title": "Samsung Galaxy A34 6/128 ГБ, Лаванда", "price": 2900000, "oldPrice": 3200000, "installment": 241666, "rating": 4.7, "reviews": 89, "delivery": "Завтра", "image": "https://images.samsung.com/is/image/samsung/p6pim/uz_ru/sm-a346elavskz/gallery/uz-ru-galaxy-a34-5g-sm-a346-sm-a346elavskz-535940026" },
-  { "id": 12, "title": "Infinix Note 40 Pro 8/256 ГБ", "price": 2750000, "oldPrice": 3100000, "installment": 229166, "rating": 4.6, "reviews": 34, "delivery": "Послезавтра", "image": "https://openshop.uz/uploads/products/photos/202403/90123.jpg" },
-  { "id": 13, "title": "Google Pixel 8 8/128 ГБ, Розовый", "price": 7800000, "oldPrice": 8500000, "installment": 650000, "rating": 4.9, "reviews": 12, "delivery": "27 апреля", "image": "https://openshop.uz/uploads/products/photos/202310/83456.jpg" },
-  { "id": 14, "title": "Realme 12 Pro+ 12/512 ГБ, Синий", "price": 4950000, "oldPrice": 5300000, "installment": 412500, "rating": 4.8, "reviews": 28, "delivery": "Послезавтра", "image": "https://openshop.uz/uploads/products/photos/202402/89456.jpg" },
-  { "id": 15, "title": "Xiaomi 14 Ultra 16/512 ГБ, Черный", "price": 13800000, "oldPrice": 14500000, "installment": 1150000, "rating": 5.0, "reviews": 9, "delivery": "Завтра", "image": "https://openshop.uz/uploads/products/photos/202403/90567.jpg" },
-  { "id": 16, "title": "iPhone 13 128 ГБ, Midnight", "price": 7100000, "oldPrice": 7800000, "installment": 591666, "rating": 4.9, "reviews": 1540, "delivery": "Завтра", "image": "https://openshop.uz/uploads/products/photos/202109/12345.jpg" },
-  { "id": 17, "title": "Vivo V30 12/256 ГБ, Голубой", "price": 5100000, "oldPrice": 5600000, "installment": 425000, "rating": 4.7, "reviews": 21, "delivery": "Послезавтра", "image": "https://openshop.uz/uploads/products/photos/202402/89123.jpg" },
-  { "id": 18, "title": "Huawei P60 Pro 8/256 ГБ, Жемчужина", "price": 9200000, "oldPrice": 10500000, "installment": 766666, "rating": 4.8, "reviews": 45, "delivery": "Завтра", "image": "https://openshop.uz/uploads/products/photos/202305/80456.jpg" },
-  { "id": 19, "title": "Oppo Reno 11 12/256 ГБ, Зеленый", "price": 4300000, "oldPrice": 4800000, "installment": 358333, "rating": 4.6, "reviews": 15, "delivery": "Послезавтра", "image": "https://openshop.uz/uploads/products/photos/202401/88789.jpg" },
-  { "id": 20, "title": "Nothing Phone (2) 12/256 ГБ, Серый", "price": 7400000, "oldPrice": 8200000, "installment": 616666, "rating": 4.9, "reviews": 67, "delivery": "26 апреля", "image": "https://openshop.uz/uploads/products/photos/202307/81567.jpg" },
-  { "id": 21, "title": "Samsung Galaxy S23 FE 8/128 ГБ", "price": 5800000, "oldPrice": 6500000, "installment": 483333, "rating": 4.7, "reviews": 112, "delivery": "Завтра", "image": "https://images.samsung.com/is/image/samsung/p6pim/uz_ru/sm-s711blgbskz/gallery/uz-ru-galaxy-s23-fe-s711-sm-s711blgbskz-538521516" },
-  { "id": 22, "title": "Redmi 13C 4/128 ГБ, Черный", "price": 1450000, "oldPrice": 1700000, "installment": 120833, "rating": 4.5, "reviews": 245, "delivery": "Завтра", "image": "https://openshop.uz/uploads/products/photos/202311/87567.jpg" },
-  { "id": 23, "title": "Honor X7b 8/128 ГБ, Серебристый", "price": 2100000, "oldPrice": 2400000, "installment": 175000, "rating": 4.8, "reviews": 93, "delivery": "Послезавтра", "image": "https://openshop.uz/uploads/products/photos/202312/88012.jpg" },
-  { "id": 24, "title": "iPhone 14 Plus 128 ГБ, Blue", "price": 9400000, "oldPrice": 10200000, "installment": 783333, "rating": 4.9, "reviews": 88, "delivery": "Завтра", "image": "https://openshop.uz/uploads/products/photos/202209/75432.jpg" },
-  { "id": 25, "title": "Tecno Camon 30 Pro 12/512 ГБ", "price": 3900000, "oldPrice": 4300000, "installment": 325000, "rating": 4.7, "reviews": 18, "delivery": "Послезавтра", "image": "https://openshop.uz/uploads/products/photos/202404/91234.jpg" },
-  { "id": 26, "title": "Motorola Edge 40 8/256 ГБ", "price": 4200000, "oldPrice": 4600000, "installment": 350000, "rating": 4.8, "reviews": 31, "delivery": "Завтра", "image": "https://openshop.uz/uploads/products/photos/202305/80123.jpg" },
-  { "id": 27, "title": "Xiaomi Redmi Note 13 4G 6/128 ГБ", "price": 2350000, "oldPrice": 2700000, "installment": 195833, "rating": 4.6, "reviews": 156, "delivery": "Завтра", "image": "https://openshop.uz/uploads/products/photos/202401/88345.jpg" },
-  { "id": 28, "title": "Samsung Galaxy A05 4/64 ГБ", "price": 1350000, "oldPrice": 1600000, "installment": 112500, "rating": 4.4, "reviews": 412, "delivery": "Послезавтра", "image": "https://images.samsung.com/is/image/samsung/p6pim/uz_ru/sm-a055fzkuskz/gallery/uz-ru-galaxy-a05-sm-a055-sm-a055fzkuskz-538600123" },
-  { "id": 29, "title": "iPhone 15 128 ГБ, Blue", "price": 9100000, "oldPrice": 10500000, "installment": 758333, "rating": 5.0, "reviews": 442, "delivery": "Завтра", "image": "https://openshop.uz/uploads/products/photos/202309/82123.jpg" },
-  { "id": 30, "title": "Poco M6 Pro 8/256 ГБ, Синий", "price": 2600000, "oldPrice": 2900000, "installment": 216666, "rating": 4.7, "reviews": 84, "delivery": "Завтра", "image": "https://openshop.uz/uploads/products/photos/202401/88456.jpg" }
-]
+function updateUI() {
+    cartCountBadge.innerText = cart.length;
+    cartList.innerHTML = cart.length === 0 ? '<p style="text-align: center; color: #888; margin-top: 50px;">Savat bo\'sh</p>' : '';
+    
+    let total = 0;
+    cart.forEach((item, index) => {
+        total += item.price;
+        const div = document.createElement('div');
+        div.className = 'cart-item';
+        div.innerHTML = `
+            <img src="${item.img}">
+            <div style="flex-grow:1">
+                <div style="font-size:14px;">${item.name}</div>
+                <div style="font-weight:bold">${item.price}$</div>
+            </div>
+            <span onclick="removeFromCart(${index})" style="cursor:pointer; color:red">🗑️</span>
+        `;
+        cartList.appendChild(div);
+    });
+    totalPriceLabel.innerText = total + '$';
+}
+
+
+function makeOrder() {
+    if (cart.length === 0) {
+        alert("Savat bo'sh!");
+        return;
+    }
+    alert("Rahmat! Buyurtmangiz qabul qilindi.");
+    cart = [];
+    updateUI();
+    hideCart();
+}
